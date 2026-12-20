@@ -25,4 +25,6 @@
 
     | Código | Apellidos y nombres |
     |---|---|
-    | | |
+    | I202502852 | Jhan Brayan Julca Vega |
+    | I202502856 | Rovel Nixer Julca Vega |
+    
