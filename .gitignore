@@ -1,7 +1,17 @@
+# Xcode
 xcuserdata/
-
 *.xcuserstate
 .DS_Store
 build/
 DerivedData/
+.build/
+
+# Swift
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcuserdatad/
+
+# Firebase
 GoogleService-Info.plist
